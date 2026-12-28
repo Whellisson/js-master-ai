@@ -1,5 +1,7 @@
 # JS Master AI
 
+![Screenshot](docs/screenshot.png)
+
 Plataforma local de prática de JavaScript: questões geradas por IA local, editor no navegador, verificação da resposta, dicas progressivas, material de estudo por tópico e chat de dúvidas.
 
 Projeto pessoal de estudo. A ideia foi parar de só assistir aula e passar a resolver questão com correção e explicação, sem pagar API de IA: o modelo roda na própria máquina, via [Ollama](https://ollama.com).
