@@ -1,0 +1,15 @@
+{
+  "name": "js-master-ai",
+  "version": "1.0.0",
+  "description": "Plataforma local de prática de JavaScript com questões e dicas geradas por IA local (Ollama)",
+  "main": "server.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
